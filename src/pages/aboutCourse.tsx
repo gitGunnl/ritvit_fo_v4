@@ -176,7 +176,7 @@ const courseOverview = [
     day: "Dagur 4",
     lessons: [
       "Skapilónir",
-      "Finn góð byrt á netinum",
+      "Finn góð birt á netinum",
       "Fortel samanhang, ein snilda.",
       "Nýtsla av myndagreining í KjattGPT",
     ],
@@ -185,7 +185,7 @@ const courseOverview = [
     day: "Dagur 5",
     lessons: [
       "Betur ritverk",
-      "Fá hjálp við tínum byrtum",
+      "Fá hjálp við tínum birtum",
       "Lætta dátu-greining við KjattGPT",
     ],
   },
